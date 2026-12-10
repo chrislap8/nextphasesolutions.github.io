@@ -36,7 +36,7 @@
       </div>
       <div class="flex items-center gap-2">
         <span class="text-slate-400">Direct Line:</span>
-        <button type="button" class="phone-reveal text-brand-blue font-bold hover:underline cursor-pointer" data-label="Click to Show Number">
+        <button type="button" class="phone-reveal text-brand-blue font-bold hover:underline cursor-pointer">
           Click to Show Number
         </button>
       </div>
@@ -60,7 +60,7 @@
         <a href="#why-us" class="hover:text-brand-blue transition">Why NextPhase</a>
       </div>
 
-      <button type="button" class="phone-reveal bg-brand-dark hover:bg-slate-800 text-white text-sm font-bold px-4 py-2.5 rounded-lg transition flex items-center gap-2 cursor-pointer shrink-0" data-label="Show Number">
+      <button type="button" class="phone-reveal bg-brand-dark hover:bg-slate-800 text-white text-sm font-bold px-4 py-2.5 rounded-lg transition flex items-center gap-2 cursor-pointer shrink-0">
         <svg class="w-4 h-4 text-brand-blue shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
         </svg>
@@ -90,7 +90,7 @@
           <a href="#quote" class="bg-brand-blue hover:bg-blue-500 text-white font-bold px-6 py-3.5 rounded-lg shadow-lg transition text-sm sm:text-base">
             Ballpark Calculator
           </a>
-          <button type="button" class="phone-reveal bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold px-6 py-3.5 rounded-lg transition text-sm sm:text-base flex items-center gap-2 cursor-pointer" data-label="Call Direct">
+          <button type="button" class="phone-reveal bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold px-6 py-3.5 rounded-lg transition text-sm sm:text-base flex items-center gap-2 cursor-pointer">
             <svg class="w-5 h-5 text-brand-blue shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
             </svg>
@@ -120,7 +120,7 @@
           <img src="hero-truck.jpg" alt="NextPhase truck and trailer loaded during residential cleanup" class="w-full h-auto object-cover" />
           <div class="bg-slate-900/95 backdrop-blur px-4 py-3 flex items-center justify-between gap-3 text-xs sm:text-sm border-t border-slate-700">
             <span class="font-semibold text-slate-200">Junk Removal • Cleanouts • Interior Demo</span>
-            <button type="button" class="phone-reveal text-brand-blue font-bold hover:underline cursor-pointer shrink-0" data-label="Reveal Number">
+            <button type="button" class="phone-reveal text-brand-blue font-bold hover:underline cursor-pointer shrink-0">
               Reveal Number
             </button>
           </div>
@@ -227,3 +227,309 @@
           </li>
           <li class="flex items-center gap-2.5">
             <svg class="w-5 h-5 text-brand-blue shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            <span>Drywall, lath &amp; plaster, non-structural partitions</span>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <svg class="w-5 h-5 text-brand-blue shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            <span>Flooring, carpet, underlay &amp; subfloor tear-out</span>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <svg class="w-5 h-5 text-brand-blue shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            <span><strong>Hauling — Call for Quote</strong> for transport</span>
+          </li>
+        </ul>
+        <div class="pt-2">
+          <a href="#quote" onclick="presetService('demo')" class="inline-block bg-brand-dark hover:bg-slate-800 text-white font-bold px-5 py-3 rounded-lg text-sm transition">
+            Calculate Demo Scope →
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-brand-light rounded-xl p-6 border border-slate-200 space-y-4">
+        <h4 class="font-extrabold text-brand-dark text-lg">Ballpark Demo Ranges</h4>
+        <div class="space-y-3 text-sm">
+          <div class="flex justify-between items-center bg-white p-3.5 rounded-lg border border-slate-200">
+            <div>
+              <span class="font-bold block text-brand-dark">Small Tear-Out</span>
+              <span class="text-xs text-slate-500">Minor strip or small room section</span>
+            </div>
+            <span class="font-extrabold text-brand-blue text-base">$350 – $650</span>
+          </div>
+          <div class="flex justify-between items-center bg-white p-3.5 rounded-lg border border-slate-200">
+            <div>
+              <span class="font-bold block text-brand-dark">Medium Room Gut</span>
+              <span class="text-xs text-slate-500">Kitchen/bath strip &amp; debris haul-away</span>
+            </div>
+            <span class="font-extrabold text-brand-blue text-base">$750 – $1,800+</span>
+          </div>
+          <div class="flex justify-between items-center bg-white p-3.5 rounded-lg border border-slate-200">
+            <div>
+              <span class="font-bold block text-brand-dark">Large Multi-Room Demo</span>
+              <span class="text-xs text-slate-500">Full interior tear-out &amp; disposal</span>
+            </div>
+            <span class="font-extrabold text-brand-blue text-base">Starting at $1,800+</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ballpark Calculator & Request Form -->
+  <section id="quote" class="py-16 bg-brand-dark text-white px-4">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl font-extrabold tracking-tight">Ballpark Calculator</h2>
+        <p class="text-slate-300 mt-2">Estimate your range or select Hauling — Call for Quote, then call our direct voice line to confirm.</p>
+      </div>
+
+      <div class="bg-white text-brand-dark rounded-2xl p-6 sm:p-8 shadow-2xl">
+        <form id="quote-form" onsubmit="handleQuoteSubmit(event)" class="space-y-6">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="service-type" class="block text-sm font-bold text-slate-700 mb-1.5">Service</label>
+              <select id="service-type" onchange="updateEstimate()" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-brand-blue">
+                <option value="junk">Junk Removal &amp; Cleanouts</option>
+                <option value="demo">Interior &amp; Selective Demo</option>
+                <option value="hauling">Hauling — Call for Quote</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="project-scale" class="block text-sm font-bold text-slate-700 mb-1.5">Load / Project Size</label>
+              <select id="project-scale" onchange="updateEstimate()" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-brand-blue">
+                <option value="small">Small</option>
+                <option value="medium" selected>Medium</option>
+                <option value="large">Large</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Estimate Box -->
+          <div class="bg-brand-light border-2 border-brand-blue/30 rounded-xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-blue block">Ballpark Estimate</span>
+              <span id="estimate-price" class="text-3xl font-extrabold text-brand-dark">$300 – $900+</span>
+              <p id="estimate-note" class="text-xs text-slate-600 mt-1">Subject to access, material weight, and on-site confirmation.</p>
+            </div>
+            <button type="button" class="phone-reveal bg-brand-blue hover:bg-blue-500 text-white font-bold px-5 py-3 rounded-lg text-sm transition shadow cursor-pointer flex items-center gap-2 shrink-0">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+              <span>Call for Quote</span>
+            </button>
+          </div>
+
+          <!-- Contact Details -->
+          <div class="grid sm:grid-cols-3 gap-4 pt-2 border-t border-slate-200">
+            <div>
+              <label for="cust-name" class="block text-xs font-bold text-slate-700 mb-1">Name *</label>
+              <input type="text" id="cust-name" required placeholder="Your name" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue" />
+            </div>
+            <div>
+              <label for="cust-phone" class="block text-xs font-bold text-slate-700 mb-1">Callback Phone *</label>
+              <input type="tel" id="cust-phone" required placeholder="Callback number" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue" />
+            </div>
+            <div>
+              <label for="cust-city" class="block text-xs font-bold text-slate-700 mb-1">Location *</label>
+              <input type="text" id="cust-city" required placeholder="Town or city" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue" />
+            </div>
+          </div>
+
+          <div>
+            <label for="cust-notes" class="block text-xs font-bold text-slate-700 mb-1">Project Notes (Optional)</label>
+            <textarea id="cust-notes" rows="2" placeholder="Items to remove, interior areas to tear out, or hauling details..." class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue"></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-brand-dark hover:bg-slate-800 text-white font-extrabold py-3.5 rounded-lg transition text-sm sm:text-base cursor-pointer">
+            Generate Summary &amp; Call Info
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose NextPhase -->
+  <section id="why-us" class="py-16 px-4 max-w-6xl mx-auto">
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+        <div class="w-10 h-10 rounded-lg bg-blue-50 text-brand-blue flex items-center justify-center mb-4">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h3 class="font-extrabold text-lg text-brand-dark mb-1">Owner-Operator Scale</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">Lean operation without franchise overhead or bloated call-center layers.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+        <div class="w-10 h-10 rounded-lg bg-blue-50 text-brand-blue flex items-center justify-center mb-4">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <h3 class="font-extrabold text-lg text-brand-dark mb-1">Careful Execution</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">Controlled tear-outs and clean loading with attention to surrounding surfaces.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+        <div class="w-10 h-10 rounded-lg bg-blue-50 text-brand-blue flex items-center justify-center mb-4">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        </div>
+        <h3 class="font-extrabold text-lg text-brand-dark mb-1">Voice-Only Line</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">Call directly on our VoIP voice line to review scope, timing, and quote details.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-brand-slate text-slate-400 py-10 px-4 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-6">
+      <div class="flex items-center gap-3">
+        <img src="logo.png" alt="NextPhase Companies Logo" class="h-10 w-auto object-contain rounded bg-white p-1" onerror="this.style.display='none'" />
+        <div>
+          <span class="block text-white font-extrabold tracking-tight">NEXTPHASE COMPANIES</span>
+          <span class="text-xs text-slate-400">Junk Removal • Cleanouts • Interior Demo • Hauling</span>
+        </div>
+      </div>
+
+      <div class="text-center sm:text-right space-y-1">
+        <div class="text-sm text-white font-bold">
+          Voice Line:
+          <button type="button" class="phone-reveal text-brand-blue hover:underline cursor-pointer ml-1">
+            Click to Show Number
+          </button>
+        </div>
+        <p class="text-xs text-slate-500">&copy; <span id="year"></span> NextPhase Companies. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Summary Modal -->
+  <div id="confirm-modal" class="hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl text-brand-dark space-y-4">
+      <div class="flex items-center gap-3 text-brand-blue">
+        <svg class="w-7 h-7 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <h3 class="text-xl font-extrabold text-brand-dark">Ballpark Summary</h3>
+      </div>
+      <p id="modal-summary" class="text-sm text-slate-600 leading-relaxed"></p>
+      <div class="bg-brand-light p-4 rounded-xl border border-slate-200 text-center space-y-1">
+        <span class="text-xs font-bold uppercase text-slate-500 block">Call Our Direct Voice Line</span>
+        <button type="button" class="phone-reveal text-lg sm:text-xl font-extrabold text-brand-blue hover:underline cursor-pointer">
+          Click to Reveal Number
+        </button>
+      </div>
+      <button type="button" onclick="closeModal()" class="w-full bg-brand-dark hover:bg-slate-800 text-white font-bold py-2.5 rounded-lg text-sm cursor-pointer">
+        Close
+      </button>
+    </div>
+  </div>
+
+  <script>
+    (function initSite() {
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      function buildVoiceContact() {
+        const codes = [50, 50, 54, 52, 55, 57, 54, 51, 57, 56];
+        const raw = codes.map(n => String.fromCharCode(n)).join('');
+        const p1 = raw.slice(0, 3);
+        const p2 = raw.slice(3, 6);
+        const p3 = raw.slice(6, 10);
+        const tail = [78, 69, 88, 84].map(n => String.fromCharCode(n)).join('');
+        return {
+          href: 'tel:+1' + p1 + p2 + p3,
+          label: p1 + '.' + p2 + '.' + tail + ' (' + p1 + '-' + p2 + '-' + p3 + ')'
+        };
+      }
+
+      document.querySelectorAll('.phone-reveal').forEach(btn => {
+        btn.addEventListener('click', function (e) {
+          if (this.dataset.revealed === 'true') return;
+          e.preventDefault();
+          const contact = buildVoiceContact();
+          const link = document.createElement('a');
+          link.href = contact.href;
+          link.textContent = contact.label;
+          link.className = 'underline font-extrabold text-inherit';
+          this.textContent = '';
+          this.appendChild(link);
+          this.dataset.revealed = 'true';
+        });
+      });
+    })();
+
+    function switchTab(tab) {
+      const junkPanel = document.getElementById('panel-junk');
+      const demoPanel = document.getElementById('panel-demo');
+      const junkBtn = document.getElementById('tab-junk');
+      const demoBtn = document.getElementById('tab-demo');
+
+      if (tab === 'junk') {
+        junkPanel.classList.remove('hidden');
+        demoPanel.classList.add('hidden');
+        junkBtn.className = 'tab-btn bg-brand-blue text-white font-bold px-6 py-3 rounded-lg shadow transition cursor-pointer';
+        demoBtn.className = 'tab-btn bg-white text-brand-dark border border-slate-300 hover:bg-slate-50 font-bold px-6 py-3 rounded-lg transition cursor-pointer';
+      } else {
+        demoPanel.classList.remove('hidden');
+        junkPanel.classList.add('hidden');
+        demoBtn.className = 'tab-btn bg-brand-blue text-white font-bold px-6 py-3 rounded-lg shadow transition cursor-pointer';
+        junkBtn.className = 'tab-btn bg-white text-brand-dark border border-slate-300 hover:bg-slate-50 font-bold px-6 py-3 rounded-lg transition cursor-pointer';
+      }
+    }
+
+    function presetService(service) {
+      document.getElementById('service-type').value = service;
+      updateEstimate();
+    }
+
+    function updateEstimate() {
+      const service = document.getElementById('service-type').value;
+      const scale = document.getElementById('project-scale').value;
+      const priceEl = document.getElementById('estimate-price');
+      const noteEl = document.getElementById('estimate-note');
+
+      if (service === 'hauling') {
+        priceEl.textContent = 'Call for Quote';
+        noteEl.textContent = 'Hauling is quoted directly by phone based on load, distance, and equipment needs.';
+        return;
+      }
+
+      if (service === 'junk') {
+        if (scale === 'small') {
+          priceEl.textContent = '$95 – $150';
+          noteEl.textContent = 'Small load range for single items or compact pickups.';
+        } else if (scale === 'medium') {
+          priceEl.textContent = '$300 – $900+';
+          noteEl.textContent = 'Medium load range for partial-to-full loads and cleanouts.';
+        } else {
+          priceEl.textContent = 'Starting at $900+';
+          noteEl.textContent = 'Large cleanout starting threshold for bigger or multi-load jobs.';
+        }
+      } else {
+        if (scale === 'small') {
+          priceEl.textContent = '$350 – $650';
+          noteEl.textContent = 'Small tear-out range for light interior removal.';
+        } else if (scale === 'medium') {
+          priceEl.textContent = '$750 – $1,800+';
+          noteEl.textContent = 'Medium tear-out range for room gut-outs and debris removal.';
+        } else {
+          priceEl.textContent = 'Starting at $1,800+';
+          noteEl.textContent = 'Large interior demolition starting threshold for larger spaces.';
+        }
+      }
+    }
+
+    function handleQuoteSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('cust-name').value.trim();
+      const city = document.getElementById('cust-city').value.trim();
+      const serviceText = document.getElementById('service-type').selectedOptions[0].text;
+      const est = document.getElementById('estimate-price').textContent;
+
+      document.getElementById('modal-summary').textContent =
+        name + ', your selection for ' + serviceText + ' in ' + city + ' shows ' + est + '. Call our voice line below to discuss details.';
+      document.getElementById('confirm-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('confirm-modal').classList.add('hidden');
+    }
+  </script>
+</body>
+</html>
